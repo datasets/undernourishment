@@ -180,7 +180,6 @@
       "spec": {
         "height": 380,
         "marginLeft": 48,
-        "marginRight": 80,
         "x": {
           "tickFormat": "d",
           "label": null
@@ -245,9 +244,9 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 6,
-            "dy": 0,
-            "textAnchor": "start",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "end",
             "fill": "#111827"
           },
           {
@@ -262,9 +261,9 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 6,
-            "dy": -8,
-            "textAnchor": "start",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "end",
             "fill": "#b45309"
           },
           {
@@ -279,9 +278,9 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 6,
-            "dy": 10,
-            "textAnchor": "start",
+            "dx": 0,
+            "dy": 18,
+            "textAnchor": "end",
             "fill": "#2563eb"
           }
         ]
