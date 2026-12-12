@@ -245,7 +245,7 @@
             "y": "v",
             "text": "label",
             "dx": 0,
-            "dy": -10,
+            "dy": 20,
             "textAnchor": "end",
             "fill": "#111827"
           },
