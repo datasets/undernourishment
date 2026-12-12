@@ -10,7 +10,7 @@ About 645 million people, 8% of the world, did not get enough to eat in 2025, by
 
 ## Data
 
-- `data/undernourishment-by-country.csv`: one row per country and three-year period, 2000-2002 to 2023-2025 (4,097 rows). FAO publishes country values only as three-year averages. Prevalence of undernourishment (%), number undernourished (millions), and moderate-or-severe and severe food insecurity (%, from 2014-2016). Where FAO reports only that a value is small ("<2.5%"), the number is blank and the `_below` column gives the threshold.
+- `data/undernourishment-by-country.csv`: one row per country and three-year period, 2000-2002 to 2023-2025 (4,097 rows). FAO publishes country values only as three-year averages. Prevalence of undernourishment (%), number undernourished (millions), and moderate-or-severe and severe food insecurity (%, from 2014-2016). Where FAO reports only that a value is small (below 2.5%), the number is blank and the `_below` column gives the threshold.
 - `data/undernourishment-regions.csv`: annual values, 2000 to 2025, for the world, FAO's regions and subregions, and groups such as least developed countries and income groups (1,092 rows). Groups overlap: do not add them.
 
 ## Caveats
