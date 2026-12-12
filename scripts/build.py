@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 z = zipfile.ZipFile(ROOT / "archive" / "fs.zip")
-rows = csv.DictReader(io.TextIOWrapper(z.open("Food_Security_Data_E_All_Data_(Normalized).csv"), encoding="latin1"))
+rows = csv.DictReader(io.TextIOWrapper(z.open("Food_Security_Data_E_All_Data_(Normalized).csv"), encoding="utf-8"))
 
 COUNTRY = {"210041": "undernourishment_pct", "210011": "undernourished_millions", "210091": "food_insecurity_moderate_or_severe_pct", "210401": "food_insecurity_severe_pct"}
 ANNUAL = {"210040": "undernourishment_pct", "210010": "undernourished_millions"}

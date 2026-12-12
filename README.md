@@ -16,7 +16,7 @@ About 645 million people, 8% of the world, did not get enough to eat in 2025, by
 ## Caveats
 
 - **These are estimates, and FAO revises the whole series each year.** Undernourishment is modelled from food supply and how unequally it is shared, not counted. Each edition of FAO's State of Food Security and Nutrition in the World revises past years, so do not mix numbers from different editions. The latest years are the least certain.
-- **Countries with very low hunger are not given a figure**: 64 of 173 countries with data in 2023-2025 are reported only as below 2.5%.
+- **Countries with very low hunger are not given a figure**: 64 of the 166 countries with undernourishment data for 2023-2025 are reported only as below 2.5%.
 - **Undernourishment is not malnutrition.** It counts people short of dietary energy (calories), not those lacking vitamins or with poor diets.
 
 ## Source and licence
