@@ -1,7 +1,7 @@
 {
   "name": "undernourishment",
   "title": "Hunger (Undernourishment) by Country",
-  "description": "Undernourishment and food insecurity for 184 countries and areas, 2000 to 2025, from FAO, with annual totals for the world and its regions. About 645 million people, 8% of the world, were undernourished in 2025. Africa now has more hungry people than Asia: 309 million against 292 million.",
+  "description": "About 645 million people, 8% of the world, were undernourished in 2025, and Africa now has more hungry people than Asia: 309 million against 292 million. Undernourishment and food insecurity for 184 countries and areas, 2000 to 2025, from FAO, with annual totals for the world and its regions.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
