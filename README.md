@@ -2,11 +2,11 @@ About 645 million people, 8% of the world, did not get enough to eat in 2025, by
 
 ## What stands out
 
-- **Hunger in Asia has halved; in Africa it has grown by two thirds.** Asia had 583 million undernourished people in 2002 and 292 million in 2025. Africa had 184 million in 2000 and 309 million in 2025, a fifth of its population (20%, up from 16% in 2015).
+- **The number of hungry people has halved in Asia and grown by two thirds in Africa.** Asia had 583 million undernourished people in 2002 and 292 million in 2025. Africa had 184 million in 2000 and 309 million in 2025, a fifth of its population. Africa's population has grown fast too, so the share is a little lower than in 2000 (20%, against 22%), though it is up from 16% in 2014.
 - **The world made progress, then lost some.** The number of hungry people fell from 836 million in 2002 to 546 million in 2014, rose to 688 million in 2022 after the pandemic, and was 645 million in 2025.
 - **China went from 127 million to below FAO's threshold.** Mainland China had 127 million undernourished people in 2000-2002 and fewer than 2.5% of its population in 2023-2025. India's number fell from 195 million to 143 million, still the world's largest. Nigeria's rose from 11 million to 52 million (from 9% of the population to 22%).
 - **In Somalia and Haiti, half the population is undernourished**: 57% and 51% in 2023-2025, followed by Madagascar, Zambia and Syria (41-42%).
-- **Food insecurity is wider than hunger.** In South Sudan, Sierra Leone and Haiti more than 80% of people faced moderate or severe food insecurity in 2023-2025 (they had to cut the quality or quantity of their food).
+- **Food insecurity is wider than hunger.** In South Sudan, Sierra Leone, Haiti, the Democratic Republic of the Congo and Malawi more than 80% of people faced moderate or severe food insecurity in 2023-2025 (they had to cut the quality or quantity of their food).
 
 ## Data
 
