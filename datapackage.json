@@ -253,34 +253,34 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2025,
-                "v": 309.2,
-                "label": "Africa 309"
+                "year": 2013,
+                "v": 180,
+                "label": "Africa: 309 in 2025"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "label",
             "dx": 0,
-            "dy": -10,
-            "textAnchor": "end",
+            "dy": 24,
+            "textAnchor": "start",
             "fill": "#b45309"
           },
           {
             "type": "text",
             "staticData": [
               {
-                "year": 2025,
-                "v": 291.8,
-                "label": "Asia 292"
+                "year": 2013,
+                "v": 375,
+                "label": "Asia: 292 in 2025"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "label",
             "dx": 0,
-            "dy": 18,
-            "textAnchor": "end",
+            "dy": -14,
+            "textAnchor": "start",
             "fill": "#2563eb"
           }
         ]
